@@ -1,0 +1,39 @@
+body{
+    background-color: black;
+}
+
+.nn{
+    width: 100;
+    height: 60px;
+    color: white;
+    background-color: black;
+    border-radius: 7px;
+}
+
+button{
+    width: 90px;
+    height: 40px;
+    border-radius: 7px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+}
+
+main{
+    display: flex;
+    gap: 20px;
+    margin-left: 50px;
+}
+
+footer{
+     display: flex;
+      color: white;
+    justify-content: space-around;
+   
+}
+
+a{
+    color: white;
+}
